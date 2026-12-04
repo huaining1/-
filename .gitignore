@@ -1,0 +1,8 @@
+# 用户运行配置
+popup_config.json
+
+# 编译产物与临时构建文件
+*.exe
+*.ico
+*.pdb
+build/
